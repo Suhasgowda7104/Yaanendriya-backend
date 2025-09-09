@@ -1,0 +1,20 @@
+{
+  "local": {
+    "username": "admin",
+    "password": "root",
+    "database": "ecommerce",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": "5432",
+    "logging": false
+  } ,   
+"development": {
+  "username": "postgres",
+  "password": "shlr2023",
+  "database": "ecommerce",
+  "host": "13.201.207.8",
+  "dialect": "postgres",
+  "port": "5432",
+  "logging": false
+}
+}  
